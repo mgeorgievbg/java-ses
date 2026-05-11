@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="mongodb.driver.sync">
+    <archive path="/Users/milen/.m2/repository/org/mongodb/mongodb-driver-sync/4.11.1/mongodb-driver-sync-4.11.1.jar" />
+    <archive path="/Users/milen/.m2/repository/org/mongodb/bson/4.11.1/bson-4.11.1.jar" />
+    <archive path="/Users/milen/.m2/repository/org/mongodb/mongodb-driver-core/4.11.1/mongodb-driver-core-4.11.1.jar" />
+    <archive path="/Users/milen/.m2/repository/org/mongodb/bson-record-codec/4.11.1/bson-record-codec-4.11.1.jar" />
+  </library>
+</eclipse-userlibraries>
+
